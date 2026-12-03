@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LedgerPro helps ambitious businesses make confident financial decisions with expert tax, audit and consulting services.">
+  <title>LedgerPro — Clarity for every business decision</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">
+    <p>Clarity today. Confidence for tomorrow.</p>
+    <a href="#contact">Talk to an advisor <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="LedgerPro home">
+      <span class="brand-mark" aria-hidden="true">L<span>.</span></span>
+      <span>ledger<span>pro</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#services">Services</a>
+      <a class="nav-link" href="#approach">Our approach</a>
+      <a class="nav-link" href="#insights">Insights</a>
+    </nav>
+    <a class="header-cta" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> FINANCIAL PARTNERS FOR WHAT'S NEXT</div>
+        <h1>Make your next<br>move your <em>best</em> move.</h1>
+        <p class="hero-description">The right financial decisions create room to grow. We bring sharp insight, practical advice and a steady hand to every stage of your business.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#services">Explore our services <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#approach">How we work <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-proof">
+          <div class="avatar-stack" aria-hidden="true"><span>JM</span><span>AK</span><span>SR</span></div>
+          <p><strong>People-first advice.</strong><br>Built around your ambitions.</p>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Abstract architectural shapes representing growth and balance">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-panel panel-back"></div><div class="art-panel panel-front">
+          <span class="panel-kicker">YOUR NEXT CHAPTER</span>
+          <span class="panel-number">01<span>/03</span></span>
+          <div class="panel-graph"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <span class="panel-caption">A clearer view forward.</span>
+        </div>
+        <div class="floating-note"><span class="note-icon">↗</span><span><strong>Forward thinking</strong><small>Every number has a story.</small></span></div>
+        <span class="hero-stamp">EST. 2012<br><b>LEDGERPRO</b></span>
+      </div>
+      <div class="hero-bottom"><span>01 — A BETTER WAY TO BUSINESS</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="services-section section-shell" id="services">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> WHAT WE DO</div>
+          <h2>Expertise that moves<br><em>you forward.</em></h2>
+        </div>
+        <p class="section-intro">From the everyday essentials to the big-picture decisions, get the right expertise in your corner.</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter services by category">
+        <div class="filter-label">BROWSE BY EXPERTISE</div>
+        <div class="filter-buttons">
+          <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All services <span>09</span></button>
+          <button class="filter-button" type="button" data-filter="tax" aria-pressed="false">Tax <span>03</span></button>
+          <button class="filter-button" type="button" data-filter="audit" aria-pressed="false">Audit <span>03</span></button>
+          <button class="filter-button" type="button" data-filter="consulting" aria-pressed="false">Consulting <span>03</span></button>
+        </div>
+      </div>
+
+      <div class="services-grid" id="services-grid" aria-live="polite">
+        <article class="service-card featured-card" data-category="tax">
+          <div class="card-topline"><span class="card-category">TAX</span><span class="card-index">01 / 09</span></div>
+          <div class="service-icon icon-tax" aria-hidden="true"><span>％</span></div>
+          <h3>Tax planning<br>& strategy</h3>
+          <p>Make tax season feel less like a deadline and more like an opportunity. Plan ahead with clarity and confidence.</p>
+          <a class="card-link" href="#contact" aria-label="Ask us about tax planning and strategy">Explore service <span>↗</span></a>
+          <span class="card-watermark" aria-hidden="true">T</span>
+        </article>
+        <article class="service-card" data-category="audit">
+          <div class="card-topline"><span class="card-category">AUDIT</span><span class="card-index">02 / 09</span></div>
+          <div class="service-icon icon-audit" aria-hidden="true"><span>✓</span></div>
+          <h3>Audit &<br>assurance</h3>
+          <p>Reliable reporting and a fresh perspective that help you build trust with the people who matter.</p>
+          <a class="card-link" href="#contact" aria-label="Ask us about audit and assurance">Explore service <span>↗</span></a>
+          <span class="card-watermark" aria-hidden="true">A</span>
+        </article>
+        <article class="service-card" data-category="consulting">
+          <div class="card-topline"><span class="card-category">CONSULTING</span><span class="card-index">03 / 09</span></div>
+          <div class="service-icon icon-consulting" aria-hidden="true"><span>↗</span></div>
+          <h3>Business<br>advisory</h3>
+          <p>Turn complex challenges into clear priorities with practical advice tailored to your next move.</p>
+          <a class="card-link" href="#contact" aria-label="Ask us about business advisory">Explore service <span>↗</span></a>
+          <span class="card-watermark" aria-hidden="true">B</span>
+        </article>
+        <article class="service-card" data-category="tax">
+          <div class="card-topline"><span class="card-category">TAX</span><span class="card-index">04 / 09</span></div>
+          <div class="service-icon icon-tax" aria-hidden="true"><span>▤</span></div>
+          <h3>Corporate tax<br>compliance</h3>
+          <p>Stay prepared and meet your obligations with a dependable team keeping every detail in view.</p>
+          <a class="card-link" href="#contact" aria-label="Ask us about corporate tax compliance">Explore service <span>↗</span></a>
+          <span class="card-watermark" aria-hidden="true">C</span>
+        </article>
+        <article class="service-card" data-category="audit">
+          <div class="card-topline"><span class="card-category">AUDIT</span><span class="card-index">05 / 09</span></div>
+          <div class="service-icon icon-audit" aria-hidden="true"><span>⌕</span></div>
+          <h3>Risk & internal<br>controls</h3>
+          <p>Understand where risk lives and strengthen the processes that keep your business moving.</p>
+          <a class="card-link" href="#contact" aria-label="Ask us about risk and internal controls">Explore service <span>↗</span></a>
+          <span class="card-watermark" aria-hidden="true">R</span>
+        </article>
+        <article class="service-card" data-category="consulting">
+          <div class="card-topline"><span class="card-category">CONSULTING</span><span class="card-index">06 / 09</span></div>
+          <div class="service-icon icon-consulting" aria-hidden="true"><span>⌁</span></div>
+          <h3>Growth &<br>performance</h3>
+          <p>Find the insight behind the numbers and build a roadmap for sustainable, measurable growth.</p>
+          <a class="card-link" href="#contact" aria-label="Ask us about growth and performance">Explore service <span>↗</span></a>
+          <span class="card-watermark" aria-hidden="true">G</span>
+        </article>
+        <article class="service-card" data-category="tax">
+          <div class="card-topline"><span class="card-category">TAX</span><span class="card-index">07 / 09</span></div>
+          <div class="service-icon icon-tax" aria-hidden="true"><span>↗</span></div>
+          <h3>Indirect tax<br>& VAT advisory</h3>
+          <p>Navigate sales tax, VAT and indirect tax requirements with clear guidance and practical planning.</p>
+          <a class="card-link" href="#contact" aria-label="Ask us about indirect tax and VAT advisory">Explore service <span>↗</span></a>
+          <span class="card-watermark" aria-hidden="true">V</span>
+        </article>
+        <article class="service-card" data-category="audit">
+          <div class="card-topline"><span class="card-category">AUDIT</span><span class="card-index">08 / 09</span></div>
+          <div class="service-icon icon-audit" aria-hidden="true"><span>⌕</span></div>
+          <h3>Forensic review<br>& investigations</h3>
+          <p>Get an independent view of unusual transactions, control concerns and financial irregularities.</p>
+          <a class="card-link" href="#contact" aria-label="Ask us about forensic review and investigations">Explore service <span>↗</span></a>
+          <span class="card-watermark" aria-hidden="true">F</span>
+        </article>
+        <article class="service-card" data-category="consulting">
+          <div class="card-topline"><span class="card-category">CONSULTING</span><span class="card-index">09 / 09</span></div>
+          <div class="service-icon icon-consulting" aria-hidden="true"><span>◎</span></div>
+          <h3>Virtual CFO<br>& financial planning</h3>
+          <p>Bring senior financial insight to budgeting, cash-flow decisions and your long-term business plan.</p>
+          <a class="card-link" href="#contact" aria-label="Ask us about virtual CFO and financial planning">Explore service <span>↗</span></a>
+          <span class="card-watermark" aria-hidden="true">C</span>
+        </article>
+      </div>
+      <p class="filter-status" id="filter-status" aria-live="polite">Showing all 9 services</p>
+    </section>
+
+    <section class="approach-section" id="approach">
+      <div class="section-shell approach-inner">
+        <div class="approach-visual"><div class="approach-circle"><span>GOOD<br>ADVICE<br><em>ADDS UP.</em></span></div><span class="visual-coordinate">LP / 2025</span></div>
+        <div class="approach-copy">
+          <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> THE LEDGERPRO DIFFERENCE</div>
+          <h2>Numbers matter.<br><em>People matter more.</em></h2>
+          <p>We take the time to understand what success looks like for you. Then we bring the right people, perspective and plan to help you get there.</p>
+          <a class="button button-light" href="#contact">Meet your new partners <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="insights-section section-shell" id="insights">
+      <div class="insights-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> A LITTLE MORE CLARITY</div><h2>Ideas worth<br><em>adding up.</em></h2></div><a class="text-link" href="#contact">More insights <span>→</span></a></div>
+      <div class="insight-row"><span class="insight-type">GUIDE · 6 MIN READ</span><h3>Five questions to ask before your next growth phase</h3><a href="#contact" aria-label="Ask us about business growth">↗</a></div>
+      <div class="insight-row"><span class="insight-type">TAX · 4 MIN READ</span><h3>A calmer approach to year-round tax planning</h3><a href="#contact" aria-label="Ask us about tax planning">↗</a></div>
+      <div class="insight-row"><span class="insight-type">PERSPECTIVE · 8 MIN READ</span><h3>What your numbers are really telling you</h3><a href="#contact" aria-label="Ask us about financial reporting">↗</a></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-shell contact-inner">
+        <div><div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> START A CONVERSATION</div><h2>Let's make<br><em>it add up.</em></h2></div>
+        <div class="contact-side"><p>Have a question, a challenge or a big idea? We'd love to hear what's next for you.</p><a class="button button-light" href="mailto:hello@ledgerpro.example">hello@ledgerpro.example <span>↗</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <a class="brand footer-brand" href="#"><span class="brand-mark">L<span>.</span></span><span>ledger<span>pro</span></span></a>
+    <p>Clear thinking. Confident business.</p>
+    <span class="copyright">© 2025 LedgerPro. All rights reserved.</span>
+  </footer>
+</body>
+</html>
