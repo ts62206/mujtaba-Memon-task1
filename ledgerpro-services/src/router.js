@@ -12,8 +12,8 @@
     "/contact": "contact"
   };
   function normalizePath(path) {
-    if (!path || path === "/") return "/";
-    return path.replace(/\\/+$/, "") || "/";
+    const segments = String(path || "/").split("/").filter(Boolean);
+    return segments.length ? "/" + segments.join("/") : "/";
   }
   function createRouter(windowRef, documentRef) {
     function render(path) {
