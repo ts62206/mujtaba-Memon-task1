@@ -3,7 +3,7 @@ const { getPreferredTheme, applyTheme, STORAGE_KEY } = require("../src/theme");
 
 describe("LedgerPro theme utility", () => {
   beforeEach(() => {
-    document.documentElement.innerHTML = "";
+    document.body.innerHTML = "";
     localStorage.clear();
   });
   test("uses the saved theme when available", () => {
