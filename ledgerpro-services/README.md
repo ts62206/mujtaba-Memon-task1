@@ -57,3 +57,20 @@ After pushing:
 4. The `Deploy LedgerPro to GitHub Pages` workflow will publish the site after a push to `main`.
 
 The CI workflow also runs on pull requests targeting `main`.
+
+
+## Single-page navigation and theme
+
+The main navigation uses the History API to move between Home (`/`), Services (`/services`), Our approach (`/about`) and Insights (`/insights`) without a full page reload. The theme control supports light and dark modes, saves the selected theme in `localStorage`, and uses the operating-system preference when no saved choice exists.
+
+## Automated tests
+
+Install the development dependencies and run the Jest suite from this directory:
+
+```bash
+npm install
+npm test
+npm run check
+```
+
+Jest runs in `jsdom`; router tests cover path normalization, navigation and unknown routes, while theme tests cover saved preferences, system preference fallback and accessible theme application.
