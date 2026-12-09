@@ -10,7 +10,7 @@
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0",
-    "lighthouse:local": "lighthouse http://localhost:4173 --preset=desktop --output=json --output-path=./reports/lighthouse-after.json"
+    "lighthouse:local": "npx lighthouse http://localhost:4173 --form-factor=mobile --throttling-method=simulate --output=json --output-path=./reports/lighthouse-after.json"
   },
   "devDependencies": {
     "jest": "^29.7.0",
