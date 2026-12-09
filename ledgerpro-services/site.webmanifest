@@ -1,0 +1,12 @@
+{
+  "id": "/",
+  "name": "LedgerPro — Clarity for every business decision",
+  "short_name": "LedgerPro",
+  "description": "Expert tax, audit and consulting services for ambitious businesses.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fbfcf8",
+  "theme_color": "#203b30",
+  "lang": "en"
+}
