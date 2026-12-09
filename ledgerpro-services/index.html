@@ -10,11 +10,10 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script>try{const t=localStorage.getItem("ledgerpro-theme");document.documentElement.dataset.theme=t==="dark"||t==="light"?t:(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");}catch(e){document.documentElement.dataset.theme="light";}</script>
   <link rel="stylesheet" href="styles.css">
-  <script src="src/theme.js" defer></script>
-  <script src="src/router.js" defer></script>
-  <script src="script.js" defer></script>
+  <script type="module" src="/src/main.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="announcement">
     <p>Clarity today. Confidence for tomorrow.</p>
     <a href="#contact">Talk to an advisor <span aria-hidden="true">↗</span></a>
@@ -33,12 +32,13 @@
       <a class="nav-link" data-route href="/services">Services</a>
       <a class="nav-link" data-route href="/about">Our approach</a>
       <a class="nav-link" data-route href="/insights">Insights</a>
+      <a class="nav-link" data-route href="/contact">Contact</a>
     </nav>
     <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode">◐</button>
     <a class="header-cta" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
   </header>
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <section class="hero section-shell" id="home">
       <div class="hero-copy">
         <div class="eyebrow"><span class="eyebrow-line"></span> FINANCIAL PARTNERS FOR WHAT'S NEXT</div>
@@ -53,7 +53,7 @@
           <p><strong>People-first advice.</strong><br>Built around your ambitions.</p>
         </div>
       </div>
-      <div class="hero-art" aria-label="Abstract architectural shapes representing growth and balance">
+      <div class="hero-art" role="img" aria-label="Abstract architectural shapes representing growth and balance">
         <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
         <div class="art-panel panel-back"></div><div class="art-panel panel-front">
           <span class="panel-kicker">YOUR NEXT CHAPTER</span>
