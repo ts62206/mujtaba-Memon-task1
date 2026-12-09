@@ -1,0 +1,18 @@
+# LedgerPro
+
+> LedgerPro helps businesses make confident financial decisions through tax, audit, and consulting services.
+
+## Website
+- Home: /
+- Services: /services
+- About: /about
+- Insights: /insights
+- Contact: /contact
+
+## Main topics
+- Tax planning and compliance
+- Audit and assurance
+- Business advisory and financial planning
+
+## Notes
+This file provides a short, machine-readable overview of the LedgerPro website. For authoritative information, use the pages on the website.
