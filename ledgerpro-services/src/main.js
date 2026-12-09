@@ -1,11 +1,7 @@
 import "../script.js";
 
 async function startLedgerPro() {
-  await Promise.all([
-    import("./router.js"),
-    import("./theme.js"),
-    import("./lazy-media.js")
-  ]);
+  await Promise.all([import("./router.js"), import("./theme.js")]);
   if (window.LedgerProGallery) window.LedgerProGallery.initGallery(document);
   if (window.LedgerProTheme) window.LedgerProTheme.initTheme(window, document);
   if (window.LedgerProRouter) window.LedgerProRouter.createRouter(window, document);
